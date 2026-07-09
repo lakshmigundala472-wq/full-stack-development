@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Social Feed</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>CodeAlpha Social</h1>
+      <p>Advanced social media full-stack experience</p>
+    </div>
+    <nav>
+      <a href="index.html">Feed</a>
+      <a href="profile.html">Profile</a>
+      <a href="auth.html">Account</a>
+      <span id="userLabel"></span>
+      <button id="logoutButton" class="link-button">Logout</button>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Create a new post</h2>
+      <form id="postForm">
+        <textarea name="content" rows="4" placeholder="Share your project update..." required></textarea>
+        <button type="submit">Post</button>
+      </form>
+    </section>
+    <section id="feed"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

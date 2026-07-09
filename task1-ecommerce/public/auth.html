@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Register</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Account</h1>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="auth.html">Account</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <span id="userLabel"></span>
+      <button id="logoutButton" class="link-button">Logout</button>
+    </nav>
+  </header>
+  <main>
+    <section class="form-grid">
+      <div class="card">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <label>Email<input type="email" name="email" required /></label>
+          <label>Password<input type="password" name="password" required /></label>
+          <button type="submit">Login</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <label>Name<input type="text" name="name" required /></label>
+          <label>Email<input type="email" name="email" required /></label>
+          <label>Password<input type="password" name="password" required /></label>
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </section>
+    <section id="authMessage"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

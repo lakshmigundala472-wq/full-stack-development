@@ -1,0 +1,45 @@
+services:
+  fullstack-app:
+    build:
+      context: .
+      dockerfile: fullstack-app/Dockerfile
+    ports:
+      - "3002:3002"
+    environment:
+      - NODE_ENV=production
+      - PORT=3002
+      - JWT_SECRET=${JWT_SECRET:-codealpha_fullstack_secret}
+    volumes:
+      - ./fullstack-app/data:/app/data
+    restart: unless-stopped
+
+  ecommerce:
+    build:
+      context: .
+      dockerfile: task1-ecommerce/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - JWT_SECRET=${JWT_SECRET:-codealpha_secret}
+    volumes:
+      - ./task1-ecommerce/data:/app/data
+    restart: unless-stopped
+
+  social-media:
+    build:
+      context: .
+      dockerfile: task2-social-media/Dockerfile
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - JWT_SECRET=${JWT_SECRET:-codealpha_social_secret}
+    volumes:
+      - ./task2-social-media/data:/app/data
+    restart: unless-stopped
+
+volumes:
+  data:

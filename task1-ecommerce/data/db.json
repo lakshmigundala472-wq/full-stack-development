@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "CodeAlpha Laptop",
+      "price": 1099,
+      "description": "Performance laptop for developers.",
+      "stock": 12,
+      "image": "https://via.placeholder.com/320x240?text=Laptop"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "price": 199,
+      "description": "Track your tasks and health.",
+      "stock": 28,
+      "image": "https://via.placeholder.com/320x240?text=Smart+Watch"
+    },
+    {
+      "id": 3,
+      "name": "Wireless Headphones",
+      "price": 149,
+      "description": "Noise-cancelling headphones for focus.",
+      "stock": 18,
+      "image": "https://via.placeholder.com/320x240?text=Headphones"
+    }
+  ],
+  "users": [],
+  "orders": []
+}

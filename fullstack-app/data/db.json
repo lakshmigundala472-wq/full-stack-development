@@ -1,0 +1,1835 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "CodeAlpha Laptop",
+      "category": "Electronics",
+      "price": 1099,
+      "description": "High-performance laptop for developers.",
+      "stock": 12,
+      "image": "https://via.placeholder.com/320x240?text=Laptop"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "category": "Wearables",
+      "price": 199,
+      "description": "Track tasks, health, and notifications.",
+      "stock": 28,
+      "image": "https://via.placeholder.com/320x240?text=Smart+Watch"
+    },
+    {
+      "id": 3,
+      "name": "Wireless Headphones",
+      "category": "Audio",
+      "price": 149,
+      "description": "Noise-cancelling headphones for focus.",
+      "stock": 18,
+      "image": "https://via.placeholder.com/320x240?text=Headphones"
+    },
+    {
+      "id": 4,
+      "name": "Compact Light Bulb",
+      "category": "Health",
+      "price": 957,
+      "description": "Compact Light Bulb — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 160,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Light%20Bulb"
+    },
+    {
+      "id": 5,
+      "name": "Multi-purpose Speaker",
+      "category": "Health",
+      "price": 797.92,
+      "description": "Multi-purpose Speaker — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 117,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Speaker"
+    },
+    {
+      "id": 6,
+      "name": "Portable Router",
+      "category": "Home",
+      "price": 556.16,
+      "description": "Portable Router — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 186,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Router"
+    },
+    {
+      "id": 7,
+      "name": "Portable Sneakers",
+      "category": "Beauty",
+      "price": 989.15,
+      "description": "Portable Sneakers — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 103,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Sneakers"
+    },
+    {
+      "id": 8,
+      "name": "Eco Light Bulb",
+      "category": "Clothing",
+      "price": 185.23,
+      "description": "Eco Light Bulb — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 153,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Light%20Bulb"
+    },
+    {
+      "id": 9,
+      "name": "Advanced Headphones",
+      "category": "Home",
+      "price": 821.52,
+      "description": "Advanced Headphones — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 57,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Headphones"
+    },
+    {
+      "id": 10,
+      "name": "Portable Laptop",
+      "category": "Sports",
+      "price": 403.24,
+      "description": "Portable Laptop — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 88,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Laptop"
+    },
+    {
+      "id": 11,
+      "name": "Compact Backpack",
+      "category": "Beauty",
+      "price": 998.35,
+      "description": "Compact Backpack — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 63,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Backpack"
+    },
+    {
+      "id": 12,
+      "name": "Eco Light Bulb",
+      "category": "Beauty",
+      "price": 512.38,
+      "description": "Eco Light Bulb — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 5,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Light%20Bulb"
+    },
+    {
+      "id": 13,
+      "name": "Wireless Light Bulb",
+      "category": "Home",
+      "price": 972.29,
+      "description": "Wireless Light Bulb — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 77,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Light%20Bulb"
+    },
+    {
+      "id": 14,
+      "name": "Premium Shampoo",
+      "category": "Electronics",
+      "price": 91.94,
+      "description": "Premium Shampoo — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 111,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Shampoo"
+    },
+    {
+      "id": 15,
+      "name": "Wireless Laptop",
+      "category": "Grocery",
+      "price": 537.72,
+      "description": "Wireless Laptop — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 116,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Laptop"
+    },
+    {
+      "id": 16,
+      "name": "Pro Vacuum",
+      "category": "Health",
+      "price": 479.6,
+      "description": "Pro Vacuum — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 68,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Vacuum"
+    },
+    {
+      "id": 17,
+      "name": "Premium Drill",
+      "category": "Beauty",
+      "price": 356.78,
+      "description": "Premium Drill — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 98,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Drill"
+    },
+    {
+      "id": 18,
+      "name": "Ultra Sneakers",
+      "category": "Sports",
+      "price": 102.06,
+      "description": "Ultra Sneakers — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 64,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Sneakers"
+    },
+    {
+      "id": 19,
+      "name": "Portable Speaker",
+      "category": "Electronics",
+      "price": 824.12,
+      "description": "Portable Speaker — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 120,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Speaker"
+    },
+    {
+      "id": 20,
+      "name": "Deluxe Camera",
+      "category": "Clothing",
+      "price": 327.17,
+      "description": "Deluxe Camera — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 72,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Camera"
+    },
+    {
+      "id": 21,
+      "name": "Classic Watch",
+      "category": "Books",
+      "price": 287.9,
+      "description": "Classic Watch — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 135,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Watch"
+    },
+    {
+      "id": 22,
+      "name": "Ultra Watch",
+      "category": "Sports",
+      "price": 525.28,
+      "description": "Ultra Watch — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 43,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Watch"
+    },
+    {
+      "id": 23,
+      "name": "Pro Watch",
+      "category": "Automotive",
+      "price": 790.25,
+      "description": "Pro Watch — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 5,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Watch"
+    },
+    {
+      "id": 24,
+      "name": "Deluxe Tent",
+      "category": "Books",
+      "price": 626.32,
+      "description": "Deluxe Tent — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 5,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Tent"
+    },
+    {
+      "id": 25,
+      "name": "Ultra Router",
+      "category": "Books",
+      "price": 587.79,
+      "description": "Ultra Router — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 122,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Router"
+    },
+    {
+      "id": 26,
+      "name": "Compact Shampoo",
+      "category": "Grocery",
+      "price": 956.32,
+      "description": "Compact Shampoo — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 176,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Shampoo"
+    },
+    {
+      "id": 27,
+      "name": "Smart Watch",
+      "category": "Beauty",
+      "price": 814.28,
+      "description": "Smart Watch — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 68,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Watch"
+    },
+    {
+      "id": 28,
+      "name": "Premium Mouse",
+      "category": "Electronics",
+      "price": 919.52,
+      "description": "Premium Mouse — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 157,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Mouse"
+    },
+    {
+      "id": 29,
+      "name": "Deluxe Drill",
+      "category": "Garden",
+      "price": 266.82,
+      "description": "Deluxe Drill — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 115,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Drill"
+    },
+    {
+      "id": 30,
+      "name": "Deluxe Tent",
+      "category": "Electronics",
+      "price": 31.31,
+      "description": "Deluxe Tent — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 66,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Tent"
+    },
+    {
+      "id": 31,
+      "name": "Wireless Coffee Maker",
+      "category": "Beauty",
+      "price": 343.36,
+      "description": "Wireless Coffee Maker — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 166,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Coffee%20Maker"
+    },
+    {
+      "id": 32,
+      "name": "Multi-purpose Light Bulb",
+      "category": "Health",
+      "price": 504.12,
+      "description": "Multi-purpose Light Bulb — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 95,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Light%20Bulb"
+    },
+    {
+      "id": 33,
+      "name": "Classic Camera",
+      "category": "Toys",
+      "price": 415.01,
+      "description": "Classic Camera — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 77,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Camera"
+    },
+    {
+      "id": 34,
+      "name": "Compact Tent",
+      "category": "Sports",
+      "price": 847.93,
+      "description": "Compact Tent — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 127,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Tent"
+    },
+    {
+      "id": 35,
+      "name": "Pro Laptop",
+      "category": "Automotive",
+      "price": 738.56,
+      "description": "Pro Laptop — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 86,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Laptop"
+    },
+    {
+      "id": 36,
+      "name": "Portable Sneakers",
+      "category": "Sports",
+      "price": 249.12,
+      "description": "Portable Sneakers — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 8,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Sneakers"
+    },
+    {
+      "id": 37,
+      "name": "Wireless Laptop",
+      "category": "Sports",
+      "price": 285,
+      "description": "Wireless Laptop — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 54,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Laptop"
+    },
+    {
+      "id": 38,
+      "name": "Wireless Drill",
+      "category": "Tools",
+      "price": 199.96,
+      "description": "Wireless Drill — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 196,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Drill"
+    },
+    {
+      "id": 39,
+      "name": "Pro Tent",
+      "category": "Clothing",
+      "price": 542.88,
+      "description": "Pro Tent — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 148,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Tent"
+    },
+    {
+      "id": 40,
+      "name": "Deluxe Drill",
+      "category": "Grocery",
+      "price": 56.09,
+      "description": "Deluxe Drill — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 77,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Drill"
+    },
+    {
+      "id": 41,
+      "name": "Compact Tent",
+      "category": "Books",
+      "price": 958.44,
+      "description": "Compact Tent — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 44,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Tent"
+    },
+    {
+      "id": 42,
+      "name": "Portable Watch",
+      "category": "Beauty",
+      "price": 670.5,
+      "description": "Portable Watch — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 79,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Watch"
+    },
+    {
+      "id": 43,
+      "name": "Classic Tent",
+      "category": "Health",
+      "price": 205.27,
+      "description": "Classic Tent — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 124,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Tent"
+    },
+    {
+      "id": 44,
+      "name": "Premium Laptop",
+      "category": "Electronics",
+      "price": 353.72,
+      "description": "Premium Laptop — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 15,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Laptop"
+    },
+    {
+      "id": 45,
+      "name": "Wireless Monitor",
+      "category": "Garden",
+      "price": 735.13,
+      "description": "Wireless Monitor — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 71,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Monitor"
+    },
+    {
+      "id": 46,
+      "name": "Multi-purpose Mouse",
+      "category": "Beauty",
+      "price": 488.2,
+      "description": "Multi-purpose Mouse — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 75,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Mouse"
+    },
+    {
+      "id": 47,
+      "name": "Ultra Router",
+      "category": "Grocery",
+      "price": 958.31,
+      "description": "Ultra Router — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 60,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Router"
+    },
+    {
+      "id": 48,
+      "name": "Compact Coffee Maker",
+      "category": "Tools",
+      "price": 424.44,
+      "description": "Compact Coffee Maker — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 112,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Coffee%20Maker"
+    },
+    {
+      "id": 49,
+      "name": "Eco Light Bulb",
+      "category": "Beauty",
+      "price": 763.24,
+      "description": "Eco Light Bulb — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 23,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Light%20Bulb"
+    },
+    {
+      "id": 50,
+      "name": "Multi-purpose Monitor",
+      "category": "Sports",
+      "price": 997.04,
+      "description": "Multi-purpose Monitor — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 51,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Monitor"
+    },
+    {
+      "id": 51,
+      "name": "Deluxe Blender",
+      "category": "Beauty",
+      "price": 115.09,
+      "description": "Deluxe Blender — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 52,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Blender"
+    },
+    {
+      "id": 52,
+      "name": "Classic Watch",
+      "category": "Sports",
+      "price": 590.32,
+      "description": "Classic Watch — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 18,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Watch"
+    },
+    {
+      "id": 53,
+      "name": "Wireless Monitor",
+      "category": "Sports",
+      "price": 276.57,
+      "description": "Wireless Monitor — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 154,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Monitor"
+    },
+    {
+      "id": 54,
+      "name": "Wireless Drill",
+      "category": "Electronics",
+      "price": 44.5,
+      "description": "Wireless Drill — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 79,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Drill"
+    },
+    {
+      "id": 55,
+      "name": "Multi-purpose Coffee Maker",
+      "category": "Clothing",
+      "price": 503.02,
+      "description": "Multi-purpose Coffee Maker — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 100,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Coffee%20Maker"
+    },
+    {
+      "id": 56,
+      "name": "Eco Coffee Maker",
+      "category": "Toys",
+      "price": 738.65,
+      "description": "Eco Coffee Maker — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 42,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Coffee%20Maker"
+    },
+    {
+      "id": 57,
+      "name": "Multi-purpose Shampoo",
+      "category": "Automotive",
+      "price": 551.54,
+      "description": "Multi-purpose Shampoo — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 164,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Shampoo"
+    },
+    {
+      "id": 58,
+      "name": "Smart Mouse",
+      "category": "Electronics",
+      "price": 78.77,
+      "description": "Smart Mouse — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 90,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Mouse"
+    },
+    {
+      "id": 59,
+      "name": "Multi-purpose Laptop",
+      "category": "Health",
+      "price": 84.55,
+      "description": "Multi-purpose Laptop — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 57,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Laptop"
+    },
+    {
+      "id": 60,
+      "name": "Advanced Router",
+      "category": "Electronics",
+      "price": 107.14,
+      "description": "Advanced Router — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 167,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Router"
+    },
+    {
+      "id": 61,
+      "name": "Compact Drill",
+      "category": "Electronics",
+      "price": 282.57,
+      "description": "Compact Drill — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 74,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Drill"
+    },
+    {
+      "id": 62,
+      "name": "Wireless Backpack",
+      "category": "Health",
+      "price": 928.36,
+      "description": "Wireless Backpack — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 131,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Backpack"
+    },
+    {
+      "id": 63,
+      "name": "Advanced Shampoo",
+      "category": "Health",
+      "price": 223.96,
+      "description": "Advanced Shampoo — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 39,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Shampoo"
+    },
+    {
+      "id": 64,
+      "name": "Multi-purpose Keyboard",
+      "category": "Automotive",
+      "price": 985,
+      "description": "Multi-purpose Keyboard — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 80,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Keyboard"
+    },
+    {
+      "id": 65,
+      "name": "Classic Speaker",
+      "category": "Clothing",
+      "price": 817.33,
+      "description": "Classic Speaker — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 75,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Speaker"
+    },
+    {
+      "id": 66,
+      "name": "Eco Router",
+      "category": "Grocery",
+      "price": 826.52,
+      "description": "Eco Router — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 158,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Router"
+    },
+    {
+      "id": 67,
+      "name": "Deluxe Watch",
+      "category": "Tools",
+      "price": 82.03,
+      "description": "Deluxe Watch — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 44,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Watch"
+    },
+    {
+      "id": 68,
+      "name": "Compact Tent",
+      "category": "Sports",
+      "price": 230.7,
+      "description": "Compact Tent — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 47,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Tent"
+    },
+    {
+      "id": 69,
+      "name": "Classic Laptop",
+      "category": "Toys",
+      "price": 133.04,
+      "description": "Classic Laptop — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 37,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Laptop"
+    },
+    {
+      "id": 70,
+      "name": "Eco Monitor",
+      "category": "Clothing",
+      "price": 727.48,
+      "description": "Eco Monitor — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 43,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Monitor"
+    },
+    {
+      "id": 71,
+      "name": "Premium Vacuum",
+      "category": "Toys",
+      "price": 115.64,
+      "description": "Premium Vacuum — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 38,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Vacuum"
+    },
+    {
+      "id": 72,
+      "name": "Multi-purpose Backpack",
+      "category": "Grocery",
+      "price": 577.33,
+      "description": "Multi-purpose Backpack — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 117,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Backpack"
+    },
+    {
+      "id": 73,
+      "name": "Ultra Camera",
+      "category": "Beauty",
+      "price": 331.5,
+      "description": "Ultra Camera — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 131,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Camera"
+    },
+    {
+      "id": 74,
+      "name": "Pro Light Bulb",
+      "category": "Automotive",
+      "price": 160.71,
+      "description": "Pro Light Bulb — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 139,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Light%20Bulb"
+    },
+    {
+      "id": 75,
+      "name": "Classic Mouse",
+      "category": "Tools",
+      "price": 960.79,
+      "description": "Classic Mouse — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 155,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Mouse"
+    },
+    {
+      "id": 76,
+      "name": "Ultra Coffee Maker",
+      "category": "Tools",
+      "price": 271.74,
+      "description": "Ultra Coffee Maker — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 25,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Coffee%20Maker"
+    },
+    {
+      "id": 77,
+      "name": "Eco Light Bulb",
+      "category": "Garden",
+      "price": 596.82,
+      "description": "Eco Light Bulb — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 141,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Light%20Bulb"
+    },
+    {
+      "id": 78,
+      "name": "Smart Drill",
+      "category": "Beauty",
+      "price": 667.78,
+      "description": "Smart Drill — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 169,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Drill"
+    },
+    {
+      "id": 79,
+      "name": "Smart Keyboard",
+      "category": "Beauty",
+      "price": 553.56,
+      "description": "Smart Keyboard — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 114,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Keyboard"
+    },
+    {
+      "id": 80,
+      "name": "Compact Mouse",
+      "category": "Garden",
+      "price": 224.58,
+      "description": "Compact Mouse — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 29,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Mouse"
+    },
+    {
+      "id": 81,
+      "name": "Smart Blender",
+      "category": "Home",
+      "price": 10.24,
+      "description": "Smart Blender — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 97,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Blender"
+    },
+    {
+      "id": 82,
+      "name": "Multi-purpose Mouse",
+      "category": "Tools",
+      "price": 864.22,
+      "description": "Multi-purpose Mouse — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 32,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Mouse"
+    },
+    {
+      "id": 83,
+      "name": "Compact Router",
+      "category": "Books",
+      "price": 362.18,
+      "description": "Compact Router — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 75,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Router"
+    },
+    {
+      "id": 84,
+      "name": "Portable Laptop",
+      "category": "Home",
+      "price": 858.19,
+      "description": "Portable Laptop — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 171,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Laptop"
+    },
+    {
+      "id": 85,
+      "name": "Deluxe Laptop",
+      "category": "Clothing",
+      "price": 410.31,
+      "description": "Deluxe Laptop — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 78,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Laptop"
+    },
+    {
+      "id": 86,
+      "name": "Smart Keyboard",
+      "category": "Garden",
+      "price": 663.47,
+      "description": "Smart Keyboard — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 2,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Keyboard"
+    },
+    {
+      "id": 87,
+      "name": "Pro Camera",
+      "category": "Grocery",
+      "price": 92.69,
+      "description": "Pro Camera — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 2,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Camera"
+    },
+    {
+      "id": 88,
+      "name": "Classic Headphones",
+      "category": "Tools",
+      "price": 182.47,
+      "description": "Classic Headphones — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 96,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Headphones"
+    },
+    {
+      "id": 89,
+      "name": "Multi-purpose Laptop",
+      "category": "Clothing",
+      "price": 237.87,
+      "description": "Multi-purpose Laptop — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 187,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Laptop"
+    },
+    {
+      "id": 90,
+      "name": "Eco Camera",
+      "category": "Clothing",
+      "price": 838.89,
+      "description": "Eco Camera — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 118,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Camera"
+    },
+    {
+      "id": 91,
+      "name": "Portable Tent",
+      "category": "Home",
+      "price": 11.69,
+      "description": "Portable Tent — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 115,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Tent"
+    },
+    {
+      "id": 92,
+      "name": "Multi-purpose Shampoo",
+      "category": "Beauty",
+      "price": 343.27,
+      "description": "Multi-purpose Shampoo — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 111,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Shampoo"
+    },
+    {
+      "id": 93,
+      "name": "Premium Vacuum",
+      "category": "Grocery",
+      "price": 32.76,
+      "description": "Premium Vacuum — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 158,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Vacuum"
+    },
+    {
+      "id": 94,
+      "name": "Premium Camera",
+      "category": "Books",
+      "price": 663.87,
+      "description": "Premium Camera — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 8,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Camera"
+    },
+    {
+      "id": 95,
+      "name": "Smart Tent",
+      "category": "Electronics",
+      "price": 68.94,
+      "description": "Smart Tent — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 48,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Tent"
+    },
+    {
+      "id": 96,
+      "name": "Compact Watch",
+      "category": "Tools",
+      "price": 598.1,
+      "description": "Compact Watch — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 191,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Watch"
+    },
+    {
+      "id": 97,
+      "name": "Portable Speaker",
+      "category": "Electronics",
+      "price": 34.22,
+      "description": "Portable Speaker — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 115,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Speaker"
+    },
+    {
+      "id": 98,
+      "name": "Multi-purpose Speaker",
+      "category": "Home",
+      "price": 93.73,
+      "description": "Multi-purpose Speaker — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 127,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Speaker"
+    },
+    {
+      "id": 99,
+      "name": "Ultra Speaker",
+      "category": "Grocery",
+      "price": 871.93,
+      "description": "Ultra Speaker — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 195,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Speaker"
+    },
+    {
+      "id": 100,
+      "name": "Ultra Keyboard",
+      "category": "Garden",
+      "price": 446.87,
+      "description": "Ultra Keyboard — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 109,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Keyboard"
+    },
+    {
+      "id": 101,
+      "name": "Portable Backpack",
+      "category": "Automotive",
+      "price": 963.29,
+      "description": "Portable Backpack — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 79,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Backpack"
+    },
+    {
+      "id": 102,
+      "name": "Compact Camera",
+      "category": "Health",
+      "price": 720.61,
+      "description": "Compact Camera — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 26,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Camera"
+    },
+    {
+      "id": 103,
+      "name": "Wireless Mouse",
+      "category": "Beauty",
+      "price": 354.6,
+      "description": "Wireless Mouse — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 199,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Mouse"
+    },
+    {
+      "id": 104,
+      "name": "Classic Sneakers",
+      "category": "Toys",
+      "price": 864.23,
+      "description": "Classic Sneakers — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 34,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Sneakers"
+    },
+    {
+      "id": 105,
+      "name": "Portable Drill",
+      "category": "Garden",
+      "price": 869.04,
+      "description": "Portable Drill — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 163,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Drill"
+    },
+    {
+      "id": 106,
+      "name": "Eco Watch",
+      "category": "Sports",
+      "price": 986.84,
+      "description": "Eco Watch — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 163,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Watch"
+    },
+    {
+      "id": 107,
+      "name": "Multi-purpose Mouse",
+      "category": "Toys",
+      "price": 686.42,
+      "description": "Multi-purpose Mouse — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 0,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Mouse"
+    },
+    {
+      "id": 108,
+      "name": "Multi-purpose Router",
+      "category": "Automotive",
+      "price": 691.03,
+      "description": "Multi-purpose Router — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 35,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Router"
+    },
+    {
+      "id": 109,
+      "name": "Smart Backpack",
+      "category": "Home",
+      "price": 530.68,
+      "description": "Smart Backpack — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 198,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Backpack"
+    },
+    {
+      "id": 110,
+      "name": "Smart Coffee Maker",
+      "category": "Clothing",
+      "price": 281.51,
+      "description": "Smart Coffee Maker — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 54,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Coffee%20Maker"
+    },
+    {
+      "id": 111,
+      "name": "Smart Blender",
+      "category": "Home",
+      "price": 486.99,
+      "description": "Smart Blender — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 65,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Blender"
+    },
+    {
+      "id": 112,
+      "name": "Multi-purpose Speaker",
+      "category": "Grocery",
+      "price": 19.75,
+      "description": "Multi-purpose Speaker — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 10,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Speaker"
+    },
+    {
+      "id": 113,
+      "name": "Eco Speaker",
+      "category": "Electronics",
+      "price": 80.84,
+      "description": "Eco Speaker — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 140,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Speaker"
+    },
+    {
+      "id": 114,
+      "name": "Premium Shampoo",
+      "category": "Garden",
+      "price": 861.01,
+      "description": "Premium Shampoo — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 10,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Shampoo"
+    },
+    {
+      "id": 115,
+      "name": "Classic Coffee Maker",
+      "category": "Grocery",
+      "price": 855.21,
+      "description": "Classic Coffee Maker — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 161,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Coffee%20Maker"
+    },
+    {
+      "id": 116,
+      "name": "Smart Sneakers",
+      "category": "Electronics",
+      "price": 582.78,
+      "description": "Smart Sneakers — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 165,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Sneakers"
+    },
+    {
+      "id": 117,
+      "name": "Smart Vacuum",
+      "category": "Health",
+      "price": 834.37,
+      "description": "Smart Vacuum — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 34,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Vacuum"
+    },
+    {
+      "id": 118,
+      "name": "Deluxe Router",
+      "category": "Home",
+      "price": 280.9,
+      "description": "Deluxe Router — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 174,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Router"
+    },
+    {
+      "id": 119,
+      "name": "Advanced Shampoo",
+      "category": "Automotive",
+      "price": 903.69,
+      "description": "Advanced Shampoo — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 56,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Shampoo"
+    },
+    {
+      "id": 120,
+      "name": "Pro Backpack",
+      "category": "Home",
+      "price": 381.65,
+      "description": "Pro Backpack — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 166,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Backpack"
+    },
+    {
+      "id": 121,
+      "name": "Eco Laptop",
+      "category": "Toys",
+      "price": 88.45,
+      "description": "Eco Laptop — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 8,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Laptop"
+    },
+    {
+      "id": 122,
+      "name": "Pro Mouse",
+      "category": "Home",
+      "price": 802.18,
+      "description": "Pro Mouse — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 23,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Mouse"
+    },
+    {
+      "id": 123,
+      "name": "Premium Keyboard",
+      "category": "Clothing",
+      "price": 272.52,
+      "description": "Premium Keyboard — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 158,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Keyboard"
+    },
+    {
+      "id": 124,
+      "name": "Wireless Monitor",
+      "category": "Garden",
+      "price": 886.79,
+      "description": "Wireless Monitor — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 61,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Monitor"
+    },
+    {
+      "id": 125,
+      "name": "Eco Blender",
+      "category": "Clothing",
+      "price": 923.41,
+      "description": "Eco Blender — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 170,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Blender"
+    },
+    {
+      "id": 126,
+      "name": "Advanced Mixer",
+      "category": "Tools",
+      "price": 874.6,
+      "description": "Advanced Mixer — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 161,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Mixer"
+    },
+    {
+      "id": 127,
+      "name": "Ultra Camera",
+      "category": "Garden",
+      "price": 753.28,
+      "description": "Ultra Camera — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 36,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Camera"
+    },
+    {
+      "id": 128,
+      "name": "Deluxe Speaker",
+      "category": "Automotive",
+      "price": 151.49,
+      "description": "Deluxe Speaker — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 112,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Speaker"
+    },
+    {
+      "id": 129,
+      "name": "Advanced Thermostat",
+      "category": "Tools",
+      "price": 516.72,
+      "description": "Advanced Thermostat — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 48,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Thermostat"
+    },
+    {
+      "id": 130,
+      "name": "Advanced Watch",
+      "category": "Home",
+      "price": 227.5,
+      "description": "Advanced Watch — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 109,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Watch"
+    },
+    {
+      "id": 131,
+      "name": "Deluxe Speaker",
+      "category": "Sports",
+      "price": 448.19,
+      "description": "Deluxe Speaker — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 61,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Speaker"
+    },
+    {
+      "id": 132,
+      "name": "Portable Watch",
+      "category": "Grocery",
+      "price": 996.13,
+      "description": "Portable Watch — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 14,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Watch"
+    },
+    {
+      "id": 133,
+      "name": "Wireless Mouse",
+      "category": "Garden",
+      "price": 663.67,
+      "description": "Wireless Mouse — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 58,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Mouse"
+    },
+    {
+      "id": 134,
+      "name": "Ultra Backpack",
+      "category": "Toys",
+      "price": 995.76,
+      "description": "Ultra Backpack — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 145,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Backpack"
+    },
+    {
+      "id": 135,
+      "name": "Wireless Tent",
+      "category": "Toys",
+      "price": 717.25,
+      "description": "Wireless Tent — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 157,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Tent"
+    },
+    {
+      "id": 136,
+      "name": "Portable Coffee Maker",
+      "category": "Books",
+      "price": 654,
+      "description": "Portable Coffee Maker — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 151,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Coffee%20Maker"
+    },
+    {
+      "id": 137,
+      "name": "Advanced Drill",
+      "category": "Books",
+      "price": 674.22,
+      "description": "Advanced Drill — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 79,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Drill"
+    },
+    {
+      "id": 138,
+      "name": "Compact Light Bulb",
+      "category": "Tools",
+      "price": 399.66,
+      "description": "Compact Light Bulb — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 5,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Light%20Bulb"
+    },
+    {
+      "id": 139,
+      "name": "Multi-purpose Coffee Maker",
+      "category": "Health",
+      "price": 335.51,
+      "description": "Multi-purpose Coffee Maker — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 10,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Coffee%20Maker"
+    },
+    {
+      "id": 140,
+      "name": "Multi-purpose Speaker",
+      "category": "Automotive",
+      "price": 464.55,
+      "description": "Multi-purpose Speaker — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 67,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Speaker"
+    },
+    {
+      "id": 141,
+      "name": "Eco Thermostat",
+      "category": "Tools",
+      "price": 674.1,
+      "description": "Eco Thermostat — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 113,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Thermostat"
+    },
+    {
+      "id": 142,
+      "name": "Compact Monitor",
+      "category": "Clothing",
+      "price": 734.73,
+      "description": "Compact Monitor — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 164,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Monitor"
+    },
+    {
+      "id": 143,
+      "name": "Pro Thermostat",
+      "category": "Health",
+      "price": 499.22,
+      "description": "Pro Thermostat — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 89,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Thermostat"
+    },
+    {
+      "id": 144,
+      "name": "Pro Tent",
+      "category": "Automotive",
+      "price": 788.88,
+      "description": "Pro Tent — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 171,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Tent"
+    },
+    {
+      "id": 145,
+      "name": "Smart Tent",
+      "category": "Clothing",
+      "price": 760.13,
+      "description": "Smart Tent — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 99,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Tent"
+    },
+    {
+      "id": 146,
+      "name": "Ultra Camera",
+      "category": "Clothing",
+      "price": 29.72,
+      "description": "Ultra Camera — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 64,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Camera"
+    },
+    {
+      "id": 147,
+      "name": "Wireless Vacuum",
+      "category": "Electronics",
+      "price": 669.96,
+      "description": "Wireless Vacuum — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 28,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Vacuum"
+    },
+    {
+      "id": 148,
+      "name": "Classic Keyboard",
+      "category": "Health",
+      "price": 521.77,
+      "description": "Classic Keyboard — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 148,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Keyboard"
+    },
+    {
+      "id": 149,
+      "name": "Smart Monitor",
+      "category": "Sports",
+      "price": 157.06,
+      "description": "Smart Monitor — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 33,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Monitor"
+    },
+    {
+      "id": 150,
+      "name": "Compact Shampoo",
+      "category": "Beauty",
+      "price": 632.17,
+      "description": "Compact Shampoo — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 117,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Shampoo"
+    },
+    {
+      "id": 151,
+      "name": "Deluxe Monitor",
+      "category": "Sports",
+      "price": 204.63,
+      "description": "Deluxe Monitor — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 167,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Monitor"
+    },
+    {
+      "id": 152,
+      "name": "Advanced Mixer",
+      "category": "Clothing",
+      "price": 106.36,
+      "description": "Advanced Mixer — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 86,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Mixer"
+    },
+    {
+      "id": 153,
+      "name": "Deluxe Router",
+      "category": "Tools",
+      "price": 869.42,
+      "description": "Deluxe Router — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 170,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Router"
+    },
+    {
+      "id": 154,
+      "name": "Compact Vacuum",
+      "category": "Garden",
+      "price": 18.35,
+      "description": "Compact Vacuum — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 45,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Vacuum"
+    },
+    {
+      "id": 155,
+      "name": "Eco Coffee Maker",
+      "category": "Home",
+      "price": 482.28,
+      "description": "Eco Coffee Maker — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 13,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Coffee%20Maker"
+    },
+    {
+      "id": 156,
+      "name": "Portable Tent",
+      "category": "Automotive",
+      "price": 160.24,
+      "description": "Portable Tent — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 29,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Tent"
+    },
+    {
+      "id": 157,
+      "name": "Classic Keyboard",
+      "category": "Clothing",
+      "price": 219.26,
+      "description": "Classic Keyboard — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 99,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Keyboard"
+    },
+    {
+      "id": 158,
+      "name": "Premium Speaker",
+      "category": "Automotive",
+      "price": 771.08,
+      "description": "Premium Speaker — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 138,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Speaker"
+    },
+    {
+      "id": 159,
+      "name": "Eco Laptop",
+      "category": "Beauty",
+      "price": 426.24,
+      "description": "Eco Laptop — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 75,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Laptop"
+    },
+    {
+      "id": 160,
+      "name": "Premium Tent",
+      "category": "Grocery",
+      "price": 599.03,
+      "description": "Premium Tent — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 149,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Tent"
+    },
+    {
+      "id": 161,
+      "name": "Eco Thermostat",
+      "category": "Grocery",
+      "price": 902.5,
+      "description": "Eco Thermostat — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 175,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Thermostat"
+    },
+    {
+      "id": 162,
+      "name": "Deluxe Coffee Maker",
+      "category": "Electronics",
+      "price": 179.07,
+      "description": "Deluxe Coffee Maker — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 192,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Coffee%20Maker"
+    },
+    {
+      "id": 163,
+      "name": "Advanced Mixer",
+      "category": "Automotive",
+      "price": 18.25,
+      "description": "Advanced Mixer — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 5,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Mixer"
+    },
+    {
+      "id": 164,
+      "name": "Compact Keyboard",
+      "category": "Automotive",
+      "price": 966.01,
+      "description": "Compact Keyboard — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 36,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Keyboard"
+    },
+    {
+      "id": 165,
+      "name": "Deluxe Shampoo",
+      "category": "Health",
+      "price": 845.85,
+      "description": "Deluxe Shampoo — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 66,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Shampoo"
+    },
+    {
+      "id": 166,
+      "name": "Premium Vacuum",
+      "category": "Beauty",
+      "price": 241.29,
+      "description": "Premium Vacuum — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 166,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Vacuum"
+    },
+    {
+      "id": 167,
+      "name": "Advanced Tent",
+      "category": "Grocery",
+      "price": 425.82,
+      "description": "Advanced Tent — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 107,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Tent"
+    },
+    {
+      "id": 168,
+      "name": "Advanced Vacuum",
+      "category": "Garden",
+      "price": 230.94,
+      "description": "Advanced Vacuum — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 8,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Vacuum"
+    },
+    {
+      "id": 169,
+      "name": "Compact Speaker",
+      "category": "Beauty",
+      "price": 284.44,
+      "description": "Compact Speaker — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 98,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Speaker"
+    },
+    {
+      "id": 170,
+      "name": "Premium Mouse",
+      "category": "Grocery",
+      "price": 808.94,
+      "description": "Premium Mouse — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 130,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Mouse"
+    },
+    {
+      "id": 171,
+      "name": "Portable Blender",
+      "category": "Clothing",
+      "price": 301.4,
+      "description": "Portable Blender — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 168,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Blender"
+    },
+    {
+      "id": 172,
+      "name": "Classic Headphones",
+      "category": "Beauty",
+      "price": 231.19,
+      "description": "Classic Headphones — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 114,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Headphones"
+    },
+    {
+      "id": 173,
+      "name": "Advanced Watch",
+      "category": "Electronics",
+      "price": 116.27,
+      "description": "Advanced Watch — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 22,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Watch"
+    },
+    {
+      "id": 174,
+      "name": "Deluxe Blender",
+      "category": "Health",
+      "price": 899.32,
+      "description": "Deluxe Blender — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 190,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Blender"
+    },
+    {
+      "id": 175,
+      "name": "Premium Shampoo",
+      "category": "Clothing",
+      "price": 71.26,
+      "description": "Premium Shampoo — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 49,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Shampoo"
+    },
+    {
+      "id": 176,
+      "name": "Smart Coffee Maker",
+      "category": "Garden",
+      "price": 317.32,
+      "description": "Smart Coffee Maker — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 163,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Coffee%20Maker"
+    },
+    {
+      "id": 177,
+      "name": "Smart Monitor",
+      "category": "Grocery",
+      "price": 983.82,
+      "description": "Smart Monitor — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 145,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Monitor"
+    },
+    {
+      "id": 178,
+      "name": "Classic Coffee Maker",
+      "category": "Automotive",
+      "price": 9.58,
+      "description": "Classic Coffee Maker — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 172,
+      "image": "https://via.placeholder.com/320x240?text=Classic%20Coffee%20Maker"
+    },
+    {
+      "id": 179,
+      "name": "Eco Tent",
+      "category": "Health",
+      "price": 261.48,
+      "description": "Eco Tent — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 190,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Tent"
+    },
+    {
+      "id": 180,
+      "name": "Premium Blender",
+      "category": "Toys",
+      "price": 763.71,
+      "description": "Premium Blender — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 185,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Blender"
+    },
+    {
+      "id": 181,
+      "name": "Wireless Tent",
+      "category": "Tools",
+      "price": 731.35,
+      "description": "Wireless Tent — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 155,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Tent"
+    },
+    {
+      "id": 182,
+      "name": "Premium Keyboard",
+      "category": "Clothing",
+      "price": 432.49,
+      "description": "Premium Keyboard — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 66,
+      "image": "https://via.placeholder.com/320x240?text=Premium%20Keyboard"
+    },
+    {
+      "id": 183,
+      "name": "Pro Router",
+      "category": "Books",
+      "price": 40.87,
+      "description": "Pro Router — high quality books product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 188,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Router"
+    },
+    {
+      "id": 184,
+      "name": "Eco Monitor",
+      "category": "Clothing",
+      "price": 225.16,
+      "description": "Eco Monitor — high quality clothing product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 188,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Monitor"
+    },
+    {
+      "id": 185,
+      "name": "Compact Thermostat",
+      "category": "Health",
+      "price": 249.87,
+      "description": "Compact Thermostat — high quality health product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 167,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Thermostat"
+    },
+    {
+      "id": 186,
+      "name": "Eco Keyboard",
+      "category": "Tools",
+      "price": 877.99,
+      "description": "Eco Keyboard — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 19,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Keyboard"
+    },
+    {
+      "id": 187,
+      "name": "Smart Mouse",
+      "category": "Tools",
+      "price": 993.71,
+      "description": "Smart Mouse — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 155,
+      "image": "https://via.placeholder.com/320x240?text=Smart%20Mouse"
+    },
+    {
+      "id": 188,
+      "name": "Pro Tent",
+      "category": "Beauty",
+      "price": 931.19,
+      "description": "Pro Tent — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 77,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Tent"
+    },
+    {
+      "id": 189,
+      "name": "Advanced Keyboard",
+      "category": "Sports",
+      "price": 62.06,
+      "description": "Advanced Keyboard — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 8,
+      "image": "https://via.placeholder.com/320x240?text=Advanced%20Keyboard"
+    },
+    {
+      "id": 190,
+      "name": "Pro Blender",
+      "category": "Automotive",
+      "price": 940.94,
+      "description": "Pro Blender — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 27,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Blender"
+    },
+    {
+      "id": 191,
+      "name": "Eco Headphones",
+      "category": "Electronics",
+      "price": 224.02,
+      "description": "Eco Headphones — high quality electronics product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 124,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Headphones"
+    },
+    {
+      "id": 192,
+      "name": "Pro Speaker",
+      "category": "Beauty",
+      "price": 422.18,
+      "description": "Pro Speaker — high quality beauty product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 151,
+      "image": "https://via.placeholder.com/320x240?text=Pro%20Speaker"
+    },
+    {
+      "id": 193,
+      "name": "Multi-purpose Vacuum",
+      "category": "Home",
+      "price": 662.63,
+      "description": "Multi-purpose Vacuum — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 9,
+      "image": "https://via.placeholder.com/320x240?text=Multi-purpose%20Vacuum"
+    },
+    {
+      "id": 194,
+      "name": "Deluxe Headphones",
+      "category": "Sports",
+      "price": 481.22,
+      "description": "Deluxe Headphones — high quality sports product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 48,
+      "image": "https://via.placeholder.com/320x240?text=Deluxe%20Headphones"
+    },
+    {
+      "id": 195,
+      "name": "Compact Laptop",
+      "category": "Toys",
+      "price": 29.12,
+      "description": "Compact Laptop — high quality toys product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 97,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Laptop"
+    },
+    {
+      "id": 196,
+      "name": "Portable Watch",
+      "category": "Automotive",
+      "price": 580.75,
+      "description": "Portable Watch — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 13,
+      "image": "https://via.placeholder.com/320x240?text=Portable%20Watch"
+    },
+    {
+      "id": 197,
+      "name": "Compact Camera",
+      "category": "Home",
+      "price": 528.89,
+      "description": "Compact Camera — high quality home product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 65,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Camera"
+    },
+    {
+      "id": 198,
+      "name": "Eco Headphones",
+      "category": "Automotive",
+      "price": 187.37,
+      "description": "Eco Headphones — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 123,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Headphones"
+    },
+    {
+      "id": 199,
+      "name": "Ultra Vacuum",
+      "category": "Garden",
+      "price": 839.06,
+      "description": "Ultra Vacuum — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 64,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Vacuum"
+    },
+    {
+      "id": 200,
+      "name": "Eco Tent",
+      "category": "Garden",
+      "price": 139.55,
+      "description": "Eco Tent — high quality garden product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 118,
+      "image": "https://via.placeholder.com/320x240?text=Eco%20Tent"
+    },
+    {
+      "id": 201,
+      "name": "Compact Light Bulb",
+      "category": "Tools",
+      "price": 231.36,
+      "description": "Compact Light Bulb — high quality tools product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 179,
+      "image": "https://via.placeholder.com/320x240?text=Compact%20Light%20Bulb"
+    },
+    {
+      "id": 202,
+      "name": "Wireless Tent",
+      "category": "Grocery",
+      "price": 838.34,
+      "description": "Wireless Tent — high quality grocery product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 57,
+      "image": "https://via.placeholder.com/320x240?text=Wireless%20Tent"
+    },
+    {
+      "id": 203,
+      "name": "Ultra Light Bulb",
+      "category": "Automotive",
+      "price": 874.97,
+      "description": "Ultra Light Bulb — high quality automotive product from CodeAlpha. Ideal for everyday use and built to last.",
+      "stock": 77,
+      "image": "https://via.placeholder.com/320x240?text=Ultra%20Light%20Bulb"
+    }
+  ],
+  "users": [],
+  "orders": [],
+  "posts": [],
+  "comments": []
+}

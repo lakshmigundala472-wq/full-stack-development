@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Fullstack App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">CodeAlpha</div>
+    <nav class="top-nav">
+      <button data-view="shop" class="nav-button active">Shop</button>
+      <button data-view="feed" class="nav-button">Feed</button>
+      <button data-view="profile" class="nav-button">Profile</button>
+    </nav>
+    <div class="header-actions">
+      <input id="searchInput" type="search" placeholder="Search products or posts..." />
+      <button id="searchBtn">Search</button>
+      <label style="display:flex;align-items:center;gap:8px;margin-left:8px;color:var(--muted);">
+        <span style="font-size:0.85rem">Products:</span>
+        <select id="productsPerLoad">
+          <option value="6">6</option>
+          <option value="12">12</option>
+          <option value="24">24</option>
+        </select>
+      </label>
+      <label style="display:flex;align-items:center;gap:8px;margin-left:8px;color:var(--muted);">
+        <span style="font-size:0.85rem">Feed:</span>
+        <select id="feedPerLoad">
+          <option value="5">5</option>
+          <option value="10">10</option>
+          <option value="20">20</option>
+        </select>
+      </label>
+      <button id="authBtn" class="primary">Login / Register</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section id="shopView" class="view active">
+      <div class="view-header">
+        <h1>Shop</h1>
+        <div class="shop-summary">Browse products, add to cart, and place orders.</div>
+      </div>
+      <div class="shop-grid" id="productsGrid"></div>
+      <div id="shopControls" style="margin-top:16px;display:flex;justify-content:center;">
+        <button id="loadMoreProducts" class="primary">Load more products</button>
+      </div>
+      <aside class="cart-panel">
+        <h2>Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-footer">
+          <strong>Total:</strong> <span id="cartTotal">$0.00</span>
+          <button id="checkoutBtn" class="primary">Checkout</button>
+        </div>
+      </aside>
+    </section>
+
+    <section id="feedView" class="view">
+      <div class="view-header">
+        <h1>Feed</h1>
+        <div class="feed-summary">Share posts, comment, like, and follow other developers.</div>
+      </div>
+      <div id="postComposer" class="composer hidden">
+        <textarea id="postContent" placeholder="Share something with the community..."></textarea>
+        <button id="publishPostBtn" class="primary">Post</button>
+      </div>
+      <div id="feedList"></div>
+      <div id="feedControls" style="margin-top:16px;display:flex;justify-content:center;">
+        <button id="loadMoreFeed" class="primary hidden">Load more posts</button>
+      </div>
+    </section>
+
+    <section id="profileView" class="view">
+      <div class="view-header">
+        <h1>Profile</h1>
+        <div id="profileSummary" class="profile-summary">Login to see your profile, orders and posts.</div>
+      </div>
+      <div id="profilePanel" class="profile-grid hidden">
+        <div class="profile-card">
+          <h2>Your Info</h2>
+          <p><strong>Name:</strong> <span id="profileName">-</span></p>
+          <p><strong>Email:</strong> <span id="profileEmail">-</span></p>
+          <p><strong>Followers:</strong> <span id="profileFollowers">0</span></p>
+          <p><strong>Following:</strong> <span id="profileFollowing">0</span></p>
+        </div>
+        <div class="profile-card">
+          <h2>Recent Orders</h2>
+          <div id="orderList"></div>
+        </div>
+      </div>
+      <div id="profilePosts" class="profile-posts hidden">
+        <h2>Your Posts</h2>
+        <div id="myPostsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button id="closeModal" class="close-btn">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <template id="productCardTemplate">
+    <article class="product-card">
+      <div class="product-card-header">
+        <img class="product-logo" alt="Product logo" />
+        <div class="product-title-wrap">
+          <h3 class="product-title"></h3>
+          <p class="product-category"></p>
+        </div>
+      </div>
+      <img class="product-image" alt="Product image" />
+      <div class="product-info">
+        <p class="product-price"></p>
+        <p class="product-description"></p>
+        <button class="add-to-cart-btn">Add to cart</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

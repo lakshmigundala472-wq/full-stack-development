@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>CodeAlpha Store</h1>
+      <p>Advanced full-stack e-commerce demo</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="auth.html">Account</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <span id="userLabel"></span>
+      <button id="logoutButton" class="link-button">Logout</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Build full-stack shopping experiences</h2>
+        <p>Search, add to cart, and checkout with JWT authentication and persistent orders.</p>
+      </div>
+      <form id="searchForm" class="search-form">
+        <input name="q" placeholder="Search products..." />
+        <button type="submit">Search</button>
+      </form>
+    </section>
+    <section id="product-list" class="grid"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
